@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>胜利油田石油科技馆元宇宙项目 - 镜头魔方标杆案例</title>
+  <meta name="description" content="让 1960 年的老厂长开口说话：数字人、数字 IP、纪录微视频与虚拟展馆的一体化交付。">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/case.css">
+</head>
+<body class="case-page">
+
+  <header class="case-nav">
+    <a class="case-nav__brand" href="index.html">镜头魔方</a>
+    <a class="case-nav__back" href="index.html">← 返回案例列表</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="hero__kicker">标杆案例 / 企业展馆</p>
+      <h1 class="hero__title">胜利油田石油科技馆元宇宙项目</h1>
+      <p class="hero__lead">打造元宇宙“石油科技馆”，让 1960 年的老厂长“开口说话”，讲述当年的奋斗故事，传承石油精神。</p>
+
+      <div class="hero__stats">
+        <div class="stat">
+          <strong>3000+</strong>
+          <span>观影人数</span>
+        </div>
+        <div class="stat">
+          <strong>9.48 万元</strong>
+          <span>项目创收</span>
+        </div>
+        <div class="stat">
+          <strong>56.75 万</strong>
+          <span>视频播放量</span>
+        </div>
+      </div>
+      <p class="hero__note">以上为项目期内的统计结果，数据口径以项目验收记录为准。</p>
+    </section>
+
+    <section class="section">
+      <h2 class="section__title">为什么做这件事</h2>
+      <div class="grid-3">
+        <article class="card">
+          <h3>亲历者在老去</h3>
+          <p>会讲当年故事的老石油人越来越少，口述史如果只停留在纸面，很容易失传。</p>
+        </article>
+        <article class="card">
+          <h3>静态陈列留不住人</h3>
+          <p>老照片、旧设备、文字展板，很难让年轻观众停下来认真看完。</p>
+        </article>
+        <article class="card">
+          <h3>精神需要载体</h3>
+          <p>“艰苦奋斗”不能只写在墙上，需要一张会说话的脸、一段能共情的声音。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section__title">交付了什么</h2>
+      <ol class="timeline">
+        <li>
+          <span class="timeline__days">24 小时</span>
+          <div>
+            <h3>数字人设计与制作</h3>
+            <p>依据老照片与口述资料还原形象，完成建模、材质与展示级渲染。</p>
+          </div>
+        </li>
+        <li>
+          <span class="timeline__days">3 天</span>
+          <div>
+            <h3>数字 IP 生成</h3>
+            <p>AIGC 生成展馆数字形象与视觉素材，形成可持续复用的 IP 资产。</p>
+          </div>
+        </li>
+        <li>
+          <span class="timeline__days">7 天</span>
+          <div>
+            <h3>纪录微视频制作</h3>
+            <p>把口述史剪成适合短视频传播的微纪录，用于展馆循环播放与线上分发。</p>
+          </div>
+        </li>
+        <li>
+          <span class="timeline__days">1 个月</span>
+          <div>
+            <h3>虚拟展馆搭建</h3>
+            <p>三维展陈空间 + 数字人讲解，形成可漫游、可讲解的元宇宙展馆。</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section">
+      <div class="section__head">
+        <h2 class="section__title">和数字人聊两句</h2>
+        <p class="section__sub">左侧是数字人形象占位，右侧已接入文字对话。后续替换为可旋转的 3D 模型与人声口型。</p>
+      </div>
+
+      <div class="stage">
+        <!-- 左侧：数字人形象 -->
+        <div class="dh">
+          <div class="dh__frame">
+            <img id="dh-image" class="dh__image" alt="1960 年老厂长数字人形象">
+            <div class="dh__fallback" aria-hidden="true">
+              <div class="dh__silhouette"></div>
+              <p>数字人形象</p>
+            </div>
+            <span class="dh__scan"></span>
+          </div>
+          <div class="dh__meta">
+            <p class="dh__name">老厂长 · 数字人</p>
+            <p class="dh__desc">1960 年入职 · 石油会战亲历者</p>
+            <p class="dh__status"><i class="dot"></i> 在线</p>
+          </div>
+        </div>
+
+        <!-- 右侧：对话框 -->
+        <div class="chat" id="chat">
+          <div class="chat__head">
+            <span class="chat__title">文字对话</span>
+            <span class="chat__hint">DeepSeek 驱动</span>
+          </div>
+
+          <div class="chat__body" id="chat-body">
+            <div class="msg msg--bot">
+              <p>同志，你来了。想听听当年的事，还是想问问这座展馆是怎么建起来的？</p>
+            </div>
+          </div>
+
+          <div class="chat__chips" id="chat-chips">
+            <button type="button" data-q="您当年在油田是做什么工作的？">您当年做什么工作？</button>
+            <button type="button" data-q="当年会战的时候，最难的是哪一件事？">最难的事是什么？</button>
+            <button type="button" data-q="这座数字展馆是怎么把您“还原”出来的？">展馆是怎么还原您的？</button>
+          </div>
+
+          <form class="chat__form" id="chat-form">
+            <input id="chat-input" type="text" placeholder="输入你想问老厂长的话…" autocomplete="off" maxlength="200">
+            <button type="submit" id="chat-send">发送</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section__title">技术实现</h2>
+      <div class="grid-4">
+        <article class="card card--tech"><h3>数字人建模</h3><p>形象还原、材质与 PBR 渲染，输出可网页加载的模型。</p></article>
+        <article class="card card--tech"><h3>AIGC 素材</h3><p>展陈视觉与 IP 形象批量生成，缩短前期制作周期。</p></article>
+        <article class="card card--tech"><h3>三维展馆</h3><p>Web 端三维场景，支持漫游、热点与讲解触发。</p></article>
+        <article class="card card--tech"><h3>对话引擎</h3><p>大模型承接人物设定，文字问答先跑通，再扩展语音与口型。</p></article>
+      </div>
+    </section>
+
+    <section class="section section--cta">
+      <h2>想做一个会讲故事的展馆？</h2>
+      <p>告诉我们你的馆藏、人物和想传达的精神，我们给出可落地的交付周期。</p>
+      <a class="btn" href="index.html">回到案例列表</a>
+    </section>
+  </main>
+
+  <footer class="case-foot">
+    <p>镜头魔方 · 工业文化数字资产活化</p>
+  </footer>
+
+  <script src="js/case.js"></script>
+</body>
+</html>

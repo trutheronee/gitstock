@@ -73,3 +73,19 @@ main {
   max-width: 720px;
   margin: 32px auto 0;
 }
+
+.card + .card {
+  margin-top: 16px;
+}
+
+.card .btn {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: var(--brand);
+  color: var(--brand-ink);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
